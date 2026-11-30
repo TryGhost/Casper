@@ -197,13 +197,13 @@ importers:
         version: 0.0.22
       autoprefixer:
         specifier: 10.7.0
-        version: 10.7.0(postcss@8.5.33)
+        version: 10.7.0(postcss@8.5.34)
       beeper:
         specifier: 2.1.0
         version: 2.1.0
       cssnano:
         specifier: 9.9.0
-        version: 9.9.0(postcss@8.5.33)
+        version: 9.9.0(postcss@8.5.34)
       gscan:
         specifier: 6.7.0
         version: 6.7.0(bare-buffer@3.7.3)(supports-color@7.2.0)
@@ -218,7 +218,7 @@ importers:
         version: 4.0.2(supports-color@7.2.0)
       gulp-postcss:
         specifier: 10.0.0
-        version: 10.0.0(postcss@8.5.33)
+        version: 10.0.0(postcss@8.5.34)
       gulp-uglify:
         specifier: 3.0.2
         version: 3.0.2
@@ -229,14 +229,14 @@ importers:
         specifier: 14.3.1
         version: 14.3.1(@types/node@26.6.11)
       postcss:
-        specifier: 8.5.33
-        version: 8.5.33
+        specifier: 8.5.34
+        version: 8.5.34
       postcss-color-mod-function:
         specifier: 4.1.1
-        version: 4.1.1(postcss@8.5.33)
+        version: 4.1.1(postcss@8.5.34)
       postcss-easy-import:
         specifier: 4.0.0
-        version: 4.0.0(postcss@8.5.33)
+        version: 4.0.0(postcss@8.5.34)
       pump:
         specifier: 3.0.4
         version: 3.0.4
@@ -1472,8 +1472,8 @@ packages:
   postcss-value-parser@4.2.0:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
 
-  postcss@8.5.33:
-    resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
+  postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
   pretty-ms@9.3.1:
@@ -2145,13 +2145,13 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  autoprefixer@10.7.0(postcss@8.5.33):
+  autoprefixer@10.7.0(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.6
       caniuse-lite: 1.0.30001828
       fraction.js: 5.3.4
       picocolors: 1.1.1
-      postcss: 8.5.33
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
   axios@1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
@@ -2382,14 +2382,14 @@ snapshots:
       crc-32: 1.2.2
       readable-stream: 4.8.0
 
-  cssnano@9.9.0(postcss@8.5.33):
+  cssnano@9.9.0(postcss@8.5.34):
     dependencies:
       '@colordx/core': 7.5.0
       '@csstools/css-tokenizer': 4.0.3
       browserslist: 4.29.6
       caniuse-api: 4.0.0
-      postcss: 8.5.33
-      postcss-calc: 11.3.0(postcss@8.5.33)
+      postcss: 8.5.34
+      postcss-calc: 11.3.0(postcss@8.5.34)
 
   debug@3.2.7(supports-color@7.2.0):
     dependencies:
@@ -2740,12 +2740,12 @@ snapshots:
       chalk: 5.6.2
       easy-transform-stream: 1.0.1
 
-  gulp-postcss@10.0.0(postcss@8.5.33):
+  gulp-postcss@10.0.0(postcss@8.5.34):
     dependencies:
       fancy-log: 2.0.0
       plugin-error: 2.0.1
-      postcss: 8.5.33
-      postcss-load-config: 5.1.0(postcss@8.5.33)
+      postcss: 8.5.34
+      postcss-load-config: 5.1.0(postcss@8.5.34)
       vinyl-sourcemaps-apply: 0.2.1
     transitivePeerDependencies:
       - jiti
@@ -3075,45 +3075,45 @@ snapshots:
     dependencies:
       ansi-colors: 1.1.0
 
-  postcss-calc@11.3.0(postcss@8.5.33):
+  postcss-calc@11.3.0(postcss@8.5.34):
     dependencies:
       '@csstools/css-tokenizer': 4.0.3
-      postcss: 8.5.33
+      postcss: 8.5.34
 
-  postcss-color-mod-function@4.1.1(postcss@8.5.33):
+  postcss-color-mod-function@4.1.1(postcss@8.5.34):
     dependencies:
       '@csstools/convert-colors': 1.4.0
-      postcss: 8.5.33
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  postcss-easy-import@4.0.0(postcss@8.5.33):
+  postcss-easy-import@4.0.0(postcss@8.5.34):
     dependencies:
       globby: 6.1.0
       is-glob: 4.0.3
       lodash: 4.18.1
       object-assign: 4.1.1
       pify: 3.0.0
-      postcss: 8.5.33
-      postcss-import: 14.1.0(postcss@8.5.33)
+      postcss: 8.5.34
+      postcss-import: 14.1.0(postcss@8.5.34)
       resolve: 1.22.14
 
-  postcss-import@14.1.0(postcss@8.5.33):
+  postcss-import@14.1.0(postcss@8.5.34):
     dependencies:
-      postcss: 8.5.33
+      postcss: 8.5.34
       postcss-value-parser: 4.2.0
       read-cache: 1.0.2
       resolve: 1.22.14
 
-  postcss-load-config@5.1.0(postcss@8.5.33):
+  postcss-load-config@5.1.0(postcss@8.5.34):
     dependencies:
       lilconfig: 3.1.5
       yaml: 2.9.1
     optionalDependencies:
-      postcss: 8.5.33
+      postcss: 8.5.34
 
   postcss-value-parser@4.2.0: {}
 
-  postcss@8.5.33:
+  postcss@8.5.34:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
