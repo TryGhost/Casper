@@ -54,7 +54,7 @@
         "autoprefixer": "10.7.1",
         "beeper": "2.1.0",
         "cssnano": "10.0.2",
-        "gscan": "6.7.0",
+        "gscan": "6.8.0",
         "gulp": "5.0.1",
         "gulp-concat": "2.6.1",
         "gulp-livereload": "4.0.2",
