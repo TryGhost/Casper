@@ -205,8 +205,8 @@ importers:
         specifier: 10.0.2
         version: 10.0.2(postcss@8.5.34)
       gscan:
-        specifier: 6.7.0
-        version: 6.7.0(bare-buffer@3.7.3)(supports-color@7.2.0)
+        specifier: 6.8.0
+        version: 6.8.0(bare-buffer@3.7.3)(supports-color@7.2.0)
       gulp:
         specifier: 5.0.1
         version: 5.0.1
@@ -416,17 +416,21 @@ packages:
   '@tryghost/errors@3.4.8':
     resolution: {integrity: sha512-wRQPjb0TuTW6ROexYKEevbePGHQTY443pTJO3/3EDZlxzWLizdP64EkL0pVh+9Y9E/wfRdyqIjzECc5+rxhTDQ==}
 
-  '@tryghost/mongo-knex@0.12.0':
-    resolution: {integrity: sha512-UCPLP4p4Owfq1yZU1aHp5DfHGtC173b1Lnr8WFW7UvuVsrAEKMTgauDp+VSyhADpaqv0Gq8xQrNG/TgAAFTARA==}
+  '@tryghost/mongo-knex@0.13.1':
+    resolution: {integrity: sha512-uSj14ye4wn0RjKtxcI8/gDECjK8cbRD7YxUl4+OP1GyyzhrUcGPpZcthW3tAQ7TUFS6r+03mjStw5Jrx7Yy2kA==}
+    engines: {node: ^22.13.0 || ^24.0.0 || ^26.0.0}
 
-  '@tryghost/mongo-utils@0.6.7':
-    resolution: {integrity: sha512-muVQhjQMLI0Rckx8EAtzIzNEXHa/4GEAEEs267bKJ3hN6yX9a5TgOTfmVl3mzWbhxHMq5lvKB2JsusHC8oSaWQ==}
+  '@tryghost/mongo-utils@0.7.1':
+    resolution: {integrity: sha512-Y/7CCJlDIARjBzTV86g0AN2k9gkhQjzJSUK13Y52f3jAedynwPo/JFs0IOTGIBMr5slIVzOT0Ggb7FtkDZQRww==}
+    engines: {node: ^22.13.0 || ^24.0.0 || ^26.0.0}
 
-  '@tryghost/nql-lang@0.7.2':
-    resolution: {integrity: sha512-8q7B2Dp1U0rPfxv1cUGnlqgTJ0o+ZtUKWzU+LklCQ274jpWu+dVcHjZEsHo6/LxXc1S3iFBNtdmY/LX6y37S0g==}
+  '@tryghost/nql-lang@0.8.2':
+    resolution: {integrity: sha512-8oMRGtLvjJveSUXmL2wLskvZ78puZOlS6Vdqu7CokuzjkCDyNECcEJSKOseAz9wWV5C8UOxucjrhBEfi/Z57rw==}
+    engines: {node: ^22.13.0 || ^24.0.0 || ^26.0.0}
 
-  '@tryghost/nql@0.13.6':
-    resolution: {integrity: sha512-aHYiJO++AtZoceitkHUBIoWHeDjKIbF6EYqEoAktyf0DAxzIva0tLaV6ehdi9O067PjyMwM5DGG5TvAkvvqedg==}
+  '@tryghost/nql@0.14.2':
+    resolution: {integrity: sha512-oQBtIxtvRy84NZxG4tiwQaebPEU9h2UBYL9STZKTNS4XE11BbL7TFnwMPJ0di8qeoeZJ8kaX7CM7GbyvWVIyVg==}
+    engines: {node: ^22.13.0 || ^24.0.0 || ^26.0.0}
 
   '@tryghost/pretty-cli@3.4.4':
     resolution: {integrity: sha512-COVOD//rFUpwDqZEeToDZzKrtvT8nTI96Ai8OMN0Tow8qoHDlSia93pYaMDMrWFMg65hWKlBKf8v0K9YQAq0fw==}
@@ -1026,9 +1030,9 @@ packages:
   graceful-fs@4.2.12:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
 
-  gscan@6.7.0:
-    resolution: {integrity: sha512-qbddQc0IYGT4M+Bu629seJQ+XpGG1rXxLItkB+UfHDnYNzpHbv58FXFyD0X2soPprInuiWr0pXVlKUQfKYfFuw==}
-    engines: {node: ^22.17.0 || ^24.0.0}
+  gscan@6.8.0:
+    resolution: {integrity: sha512-StNHXMb9bnFVeQRH2G4ovnmiz3uFAdSFKC1V6oG12hrNdTX+oXIRKqyxNKq9nDO59T6QYaRDvIkrfcP+WqZiug==}
+    engines: {node: ^22.17.0 || ^24.0.0 || ^26.0.0}
     hasBin: true
 
   gulp-cli@3.1.0:
@@ -1589,8 +1593,8 @@ packages:
     resolution: {integrity: sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==}
     hasBin: true
 
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1999,26 +2003,26 @@ snapshots:
 
   '@tryghost/errors@3.4.8': {}
 
-  '@tryghost/mongo-knex@0.12.0(supports-color@7.2.0)':
+  '@tryghost/mongo-knex@0.13.1(supports-color@7.2.0)':
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       lodash: 4.18.1
     transitivePeerDependencies:
       - supports-color
 
-  '@tryghost/mongo-utils@0.6.7':
+  '@tryghost/mongo-utils@0.7.1':
     dependencies:
       lodash: 4.18.1
 
-  '@tryghost/nql-lang@0.7.2':
+  '@tryghost/nql-lang@0.8.2':
     dependencies:
       luxon: 3.7.2
 
-  '@tryghost/nql@0.13.6(supports-color@7.2.0)':
+  '@tryghost/nql@0.14.2(supports-color@7.2.0)':
     dependencies:
-      '@tryghost/mongo-knex': 0.12.0(supports-color@7.2.0)
-      '@tryghost/mongo-utils': 0.6.7
-      '@tryghost/nql-lang': 0.7.2
+      '@tryghost/mongo-knex': 0.13.1(supports-color@7.2.0)
+      '@tryghost/mongo-utils': 0.7.1
+      '@tryghost/nql-lang': 0.8.2
       lodash: 4.18.1
       mingo: 2.5.3
     transitivePeerDependencies:
@@ -2680,17 +2684,17 @@ snapshots:
 
   graceful-fs@4.2.12: {}
 
-  gscan@6.7.0(bare-buffer@3.7.3)(supports-color@7.2.0):
+  gscan@6.8.0(bare-buffer@3.7.3)(supports-color@7.2.0):
     dependencies:
       '@tryghost/debug': 2.3.23(supports-color@7.2.0)
       '@tryghost/errors': 3.4.8
-      '@tryghost/nql': 0.13.6(supports-color@7.2.0)
+      '@tryghost/nql': 0.14.2(supports-color@7.2.0)
       '@tryghost/pretty-cli': 3.4.4
       '@tryghost/zip': 4.1.0(bare-buffer@3.7.3)
       chalk: 6.0.1
       handlebars: 4.7.10
       lodash: 4.18.1
-      semver: 7.8.5
+      semver: 7.8.6
       validator: 13.15.35
     transitivePeerDependencies:
       - bare-abort-controller
@@ -3224,7 +3228,7 @@ snapshots:
   semver@6.3.2:
     optional: true
 
-  semver@7.8.5: {}
+  semver@7.8.6: {}
 
   side-channel-list@1.0.1:
     dependencies:
