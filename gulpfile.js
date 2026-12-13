@@ -17,7 +17,7 @@ const fs = require('fs');
 const autoprefixer = require('autoprefixer');
 const colorFunction = require('postcss-color-mod-function');
 const cssnano = require('cssnano');
-const easyimport = require('postcss-easy-import');
+const postcssImport = require('postcss-import');
 
 // translations support
 const { mergeLocales } = require('@tryghost/theme-translations/build');
@@ -51,7 +51,7 @@ function css(done) {
     pump([
         src('assets/css/*.css', {sourcemaps: true}),
         postcss([
-            easyimport,
+            postcssImport,
             colorFunction(),
             autoprefixer(),
             cssnano()
