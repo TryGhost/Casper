@@ -190,8 +190,8 @@ importers:
   .:
     devDependencies:
       '@tryghost/release-utils':
-        specifier: 0.10.1
-        version: 0.10.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+        specifier: 0.10.2
+        version: 0.10.2(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@tryghost/theme-translations':
         specifier: 0.0.22
         version: 0.0.22
@@ -410,9 +410,6 @@ packages:
   '@tryghost/debug@2.3.23':
     resolution: {integrity: sha512-/fYNYoSUpX8iTr4i2VmJljfehqkljLYbLN5kU5EenvwHue6SHOycGel1r7GsdKKEuDTB2Ckk8/ji+D6D06A6Ng==}
 
-  '@tryghost/errors@3.4.6':
-    resolution: {integrity: sha512-ASkzjp0gZrJ0KBEDdzFwU2CMiNjVv35gDhMjPHrE3HM+tOPLjCGKVyJTAESd+5dGg4oVnvbLa0JMy0GlcS3GGQ==}
-
   '@tryghost/errors@3.4.8':
     resolution: {integrity: sha512-wRQPjb0TuTW6ROexYKEevbePGHQTY443pTJO3/3EDZlxzWLizdP64EkL0pVh+9Y9E/wfRdyqIjzECc5+rxhTDQ==}
 
@@ -435,8 +432,8 @@ packages:
   '@tryghost/pretty-cli@3.4.4':
     resolution: {integrity: sha512-COVOD//rFUpwDqZEeToDZzKrtvT8nTI96Ai8OMN0Tow8qoHDlSia93pYaMDMrWFMg65hWKlBKf8v0K9YQAq0fw==}
 
-  '@tryghost/release-utils@0.10.1':
-    resolution: {integrity: sha512-sjVIzO2VbUg9cgM3pve/qfWH988oKTBpkk1jU9MksNoLjs+031YdyrFY9TkBIPMW0uRj3RYEGg5RwTJzX1/0Ew==}
+  '@tryghost/release-utils@0.10.2':
+    resolution: {integrity: sha512-SY18VnVFGsQLFsyplV61xrs4PyGpVMy2hI2HdApr8Onm9xIqxLahxk3JQ+YUB7M2RBgr5RmgWyjJeaDBnPTkVg==}
 
   '@tryghost/root-utils@2.4.0':
     resolution: {integrity: sha512-Mil+TJ6eolD8lXgSiWScDgaDRA7ANbjfgHjEioP5CrebZJLM4PAfV94hzHl/Em7KA3fvDMWM5IhMku2JFBkNjw==}
@@ -537,8 +534,8 @@ packages:
     peerDependencies:
       postcss: ^8.1.0
 
-  axios@1.21.1:
-    resolution: {integrity: sha512-6eI5Q/Y4u/Um9dDlsRoq5pY2rxnUTv+L4PpLitnbk/i4jb3MxLZ5CsN5Ih3IysbeRYK4pR+P7qfMsOQl9fwwFQ==}
+  axios@1.22.0:
+    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
   b4a@1.9.0:
     resolution: {integrity: sha512-dpfcF9fDNR6++cthXR67iyhgqWy9CBouAvIWhIntzBG6cvK/cnIPiZQjBwi/ZqjjBEDGfoNDtmB0kTjroOJ3pQ==}
@@ -1491,10 +1488,6 @@ packages:
     resolution: {integrity: sha512-cdGef/drWFoydD1JsMzuFf8100nZl+GT+yacc2bEced5f9Rjk4z+WtFUTBu9PhOi9j/jfmBPu0mMEY4wIdAF8A==}
     engines: {node: '>= 0.6.0'}
 
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
-
   pump@3.0.4:
     resolution: {integrity: sha512-VS7sjc6KR7e1ukRFhQSY5LM2uBWAUPiOPa/A3mkKmiMwSmRFUITt0xuj+/lesgnCv+dPIEYlkzrcyXgquIHMcA==}
 
@@ -1999,8 +1992,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tryghost/errors@3.4.6': {}
-
   '@tryghost/errors@3.4.8': {}
 
   '@tryghost/mongo-knex@0.13.1(supports-color@7.2.0)':
@@ -2033,10 +2024,10 @@ snapshots:
       chalk: 6.0.1
       sywac: 1.3.0
 
-  '@tryghost/release-utils@0.10.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@tryghost/release-utils@0.10.2(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
-      '@tryghost/errors': 3.4.6
-      axios: 1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+      '@tryghost/errors': 3.4.8
+      axios: 1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       emoji-regex: 11.0.0
       execa: 10.2.1
       lodash: 4.18.1
@@ -2158,12 +2149,11 @@ snapshots:
       postcss: 8.5.34
       postcss-value-parser: 4.2.0
 
-  axios@1.21.1(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
+  axios@1.22.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3(supports-color@7.2.0))
       form-data: 4.0.6
       https-proxy-agent: 5.0.1(supports-color@7.2.0)
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -3127,8 +3117,6 @@ snapshots:
   process-nextick-args@2.0.1: {}
 
   process@0.11.10: {}
-
-  proxy-from-env@2.1.0: {}
 
   pump@3.0.4:
     dependencies:
